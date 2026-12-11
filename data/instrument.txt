@@ -1,0 +1,5 @@
+1	Piano
+2	Guitar
+3	Violin
+4	Drums
+5	Vocals
